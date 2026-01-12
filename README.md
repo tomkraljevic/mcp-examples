@@ -23,3 +23,14 @@ The above two files are integrated with Claude desktop in the file below:
   }
 }
 ```
+
+
+## Client example
+
+url: https://modelcontextprotocol.io/docs/develop/build-client
+
+- client.py
+
+```
+python client.py weather.py
+```
